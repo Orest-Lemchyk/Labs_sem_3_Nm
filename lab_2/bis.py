@@ -26,4 +26,6 @@ def bisection(a, b, tol=1e-6, max_iter=100):
 
 a, b = -2, 0
 root = bisection(a, b)
+fc = f(root)
 print(f"\nНаближений корінь: x ≈ {root:.8f}")
+print("перевірка x**3 - x**2 + 3=", fc)
